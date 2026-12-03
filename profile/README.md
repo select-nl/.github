@@ -7,3 +7,7 @@ Select.nl is focused on connecting organizations and professionals, with an emph
 ## Website
 
 Visit: [https://www.select.nl](https://www.select.nl)
+
+## Cryptographic modernization
+
+Post-quantum readiness work belongs where each service controls its transport, signing keys, or recovery material. For shared protocols, verify interoperability with consumers before changing the issuer. Deployment owners verify the negotiated connection and record the rollout separately from the repository change.
